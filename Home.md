@@ -41,3 +41,10 @@ Acceptance Criteria: Confirm that the Bitcoin price updates dynamically in the G
 
 Deploy the entire cluster on two nodes in Google Cloud Platform.
 Acceptance Criteria: Ensure all pods are running on the cloud and are monitored via Grafana, which should also be deployed on the cloud. (Jihad, Y&Y)
+
+## 23/11/24
+
+dehbiy: 
+
+to get all the clusters you can switch to: kubectl config get-contexts
+to actually switch to them: kubectl config use-context CLUSTER_NAME
