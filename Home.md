@@ -47,4 +47,5 @@ Acceptance Criteria: Ensure all pods are running on the cloud and are monitored 
 dehbiy: 
 
 to get all the clusters you can switch to: kubectl config get-contexts
+
 to actually switch to them: kubectl config use-context CLUSTER_NAME
