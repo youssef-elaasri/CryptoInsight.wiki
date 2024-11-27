@@ -49,3 +49,13 @@ dehbiy:
 to get all the clusters you can switch to: kubectl config get-contexts
 
 to actually switch to them: kubectl config use-context CLUSTER_NAME
+
+## 27/11/24
+
+dehbiy:
+
+When you run terraform plan and the GKE Cluster isn't deployed yet, you get an error saying that there is no host.
+
+Just run this command first: terraform apply -target=google_container_cluster.gke_cluster
+
+It only run the cluster so that everything is in order
