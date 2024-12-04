@@ -59,3 +59,42 @@ When you run terraform plan and the GKE Cluster isn't deployed yet, you get an e
 Just run this command first: terraform apply -target=google_container_cluster.primary
 
 It only run the cluster so that everything is in order
+
+## 04/12/2024
+
+## Preparation for the follow up
+
+### Current state of the APP in general:
+
+Data streamer is getting BTC price from Binance web socket, it publish it to kafka, then the database read it and we can see the price of BTC on the db portal. This runs successfully on the cloud, monitored by a grafana dashboard
+
+Ressources: 3 x nodes Machine e2-standard-2 (8GB RAM and 50 GB disk)
+
+#### Devops:
+
+##### Current state:
+
+Local cluster with 5 pods easily deployable to GKE google cloud using terraform.
+
+##### To do : 
+1- Merge with main
+
+2- Create an auto deployment to GKE after a push to main with github CI/CD
+
+3- Design an Architecture of our pods and the communication that happens
+
+#### SRE:
+
+##### Current state:
+
+1- Kube-state-metric configured with prometheus + a custom metric to calculate latency
+
+2- Grafana dashboard monitoring our infrastructure
+
+
+##### To do : 
+1- Review the latency histogram 
+
+2- Add one metric concerning the datastream 
+
+
