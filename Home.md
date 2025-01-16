@@ -1,6 +1,6 @@
 Welcome to the CryptoInsight wiki!
 
-27/10/2024
+## 27/10/2024
 
 dehbiy: installed terraform and gcloud. I did the authentification with the command gcloud auth application-default login
 
@@ -14,7 +14,7 @@ Probably have took some notes here but they got deleted
 
 ***
 
-03/10/24
+## 03/10/24
 
 dehbiy:
 connect to gcloud: gcloud auth login
