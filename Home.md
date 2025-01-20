@@ -99,6 +99,6 @@ Local cluster with 5 pods easily deployable to GKE google cloud using terraform.
 
 
 ### 20/01/25
-List all cluster : gcloud container clusters list
-Connect to cluster with kubectl: gcloud container clusters get-credentials <cluster-name> --region <region>
+- List all cluster : gcloud container clusters list
+- Connect to cluster with kubectl: gcloud container clusters get-credentials <cluster-name> --region <region>
 
